@@ -1,17 +1,11 @@
-#include <iostream>
-using namespace std;
-
-int main(int argc, char* argv[]) {
-
-    if (argc == 1) {
-        cout << "Hello, World!" << endl;
-    } 
-    else {
-        
-        for (string name : vector<string>(argv + 1, argv + argc)) {
-            cout << "Hello, " << name << "!" << endl;
+class Greet {
+    public static void main(String[] args) {
+        if (args.length == 0) {
+            System.out.println("Hello, World!");
+        } else {
+            for (String name : args) {
+                System.out.println("Hello, " + name + "!");
+            }
         }
     }
-
-    return 0;
 }
