@@ -1,16 +1,9 @@
-#include <iostream>
-using namespace std;
-
-int main(int argc, char* argv[]) {
-    string name;
-  
-    if (argc > 1) {
-        name = argv[1];   
-    } else {
-        name = "World";   
+class Greet {
+    public static void main(String[] args) {
+        if (args.length > 0) {
+            System.out.println("Hello, " + args[0] + "!");
+        } else {
+            System.out.println("Hello, World!");
+        }
     }
-
-    cout << "Hello, " << name << "!" << endl;
-
-    return 0;
 }
